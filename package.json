@@ -1,0 +1,9 @@
+{
+  "name": "netbird-japanese-patch",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "acorn": "8.15.0",
+    "acorn-walk": "8.3.4"
+  }
+}
